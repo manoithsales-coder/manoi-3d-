@@ -1,6 +1,6 @@
 # MANOI 3D Store Designer
 
-ตัวแก้ไขร้าน MANOI แบบ 3 มิติในเบราว์เซอร์ (รุ่น 61)
+ตัวแก้ไขร้าน MANOI แบบ 3 มิติในเบราว์เซอร์ (รุ่น 62)
 
 เปิดใช้งาน: https://manoithsales-coder.github.io/manoi-3d-/
 
